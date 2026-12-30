@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.png" width="250" alt="Fragbox logo"></p>
+<p align="center"><img src="blob:https://chatgpt.com/07b8f6d9-f293-485c-b635-5ac5236503d0" width="250" alt="Fragbox logo"></p>
 
 <h1 align="center">Fragbox</h1>
 
