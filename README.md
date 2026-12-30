@@ -1,5 +1,3 @@
-<p align="center"><img src="blob:https://chatgpt.com/07b8f6d9-f293-485c-b635-5ac5236503d0" width="250" alt="Fragbox logo"></p>
-
 <h1 align="center">Fragbox</h1>
 
 <p align="center">A lightweight game clipping and recording app for Windows, written in Rust.</p>
