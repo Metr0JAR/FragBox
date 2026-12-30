@@ -1,49 +1,66 @@
+<p align="center">
+  <img src="logo.png" width="220" alt="Fragbox logo">
+</p>
+
 <h1 align="center">Fragbox</h1>
 
-<p align="center">A lightweight game clipping and recording app for Windows, written in Rust.</p>
+<p align="center">
+  <b>Clip the play. Keep your FPS in mind.</b><br>
+  A lightweight game clipping and recording app for Windows, written in Rust.
+</p>
 
-## Features
-- **Instant clips:** press F8 to save the last few seconds (10 to 300)
-- **Recording:** press F9 to start and stop
-- **Capture choice:** a whole screen or a single app window
-- **Audio mixer:** separate desktop and microphone volume
-- **GPU encoding:** NVIDIA, AMD or Intel
-- **Clip sound:** lets you know the video was saved
-- **Settings:** FPS and video quality
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-e5141e?style=for-the-badge" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/Made%20with-Rust-111111?style=for-the-badge&logo=rust" alt="Made with Rust">
+  <img src="https://img.shields.io/badge/License-MIT-ffffff?style=for-the-badge" alt="MIT license">
+</p>
 
-## Requirements
-- Windows 10 or 11
-- A GPU with hardware video encoding
+<p align="center">
+  <a href="../../releases/latest"><b>⬇️ Download Fragbox</b></a>
+</p>
 
-## Install
-1. Download `FragboxSetup.exe` from the **Releases** page.
-2. Run it. FFmpeg is included, so there's nothing else to install.
+---
 
-Windows may show a warning because the app isn't code-signed. Click **More info → Run anyway** if you trust the download.
+## ✨ Features
 
-## How to use
-1. Open your game, then open Fragbox.
-2. Choose what to capture, your desktop audio and your microphone.
-3. Click **Start capture**.
-4. Press **F8** to save a clip or **F9** to record.
+| | |
+|---|---|
+| 🎬 **Instant clips** | Save the last 10 to 300 seconds with **F8** |
+| 🔴 **Recording** | Start and stop with **F9** |
+| 🖥️ **Capture choice** | Whole screen or a single app |
+| 🎚️ **Mixer** | Desktop and mic volume with live meters |
+| 🖼️ **Gallery** | Thumbnails, play and delete inside the app |
+| ⚡ **GPU encoding** | NVIDIA, AMD and Intel |
+| 🎨 **Design** | Dark red theme with animated buttons |
 
-Videos are saved in `Videos\Fragbox\<game name>`.
+## 🚀 Quick start
 
-## Good to know
-- App capture records one window's picture, but audio still includes all desktop sound.
-- After restarting a game, click **Refresh** and select it again.
-- If a game shows up black or frozen, try **Fullscreen Windowed** mode.
-- Settings reset when you close the app.
+1. Download the installer from [Releases](../../releases/latest) and run it.
+2. Open your game, then open Fragbox.
+3. Pick what to capture and your audio devices.
+4. Click **Start capture**.
+5. Press **F8** when something good happens.
 
-## Build from source
-Install Rust, the Visual Studio C++ build tools, FFmpeg 8.1 or newer and Inno Setup, then run `build.bat`.
+Your videos are in the **Gallery** tab and in `Videos\Fragbox`.
 
-## Credits
-The installer includes [FFmpeg](https://ffmpeg.org), licensed under GPL v3.
+> [!NOTE]
+> Fragbox isn't code-signed yet, so Windows may warn you. If you trust the download, click **More info → Run anyway**.
 
-- Build: https://github.com/BtbN/FFmpeg-Builds
-- Source: https://github.com/FFmpeg/FFmpeg
-- License: https://www.gnu.org/licenses/gpl-3.0.html
+## 💡 Tips
 
-## License
+- App capture records one window, but audio includes all desktop sound.
+- Restarted your game? Click **Refresh** and select it again.
+- Black or frozen video? Try **Fullscreen Windowed** mode.
+
+## 🛠️ Build from source
+
+Install Rust, the Visual Studio C++ build tools, FFmpeg 8.1+ and Inno Setup, then run `build.bat`.
+
+## ❤️ Credits
+
+The installer includes [FFmpeg](https://ffmpeg.org) under [GPL v3](https://www.gnu.org/licenses/gpl-3.0.html).
+[Build](https://github.com/BtbN/FFmpeg-Builds) · [Source](https://github.com/FFmpeg/FFmpeg)
+
+## 📄 License
+
 Fragbox's own code is released under the MIT License.
